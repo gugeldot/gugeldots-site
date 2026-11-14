@@ -129,13 +129,17 @@ function applyReportsLanguage() {
 }
 
 let pdfCloseTimer = null;
+let pdfFallbackTimer = null;
 
 function openPdfModal(name, pdf, sha256) {
     clearTimeout(pdfCloseTimer);
+    clearTimeout(pdfFallbackTimer);
     const frame = document.getElementById('pdfFrame');
     frame.classList.remove('loaded');
     document.getElementById('pdfTitle').textContent = name;
     frame.src = pdf;
+    // Some mobile browsers never fire load for an inline PDF: don't leave it invisible
+    pdfFallbackTimer = setTimeout(() => frame.classList.add('loaded'), 2000);
     document.getElementById('pdfOpen').href = pdf;
     document.getElementById('pdfDownload').href = pdf;
     document.getElementById('pdfModal').classList.add('active');
@@ -148,6 +152,7 @@ function closePdfModal() {
     document.body.style.overflow = '';
     // Blank the iframe only after the exit animation, or it would flash empty
     clearTimeout(pdfCloseTimer);
+    clearTimeout(pdfFallbackTimer);
     pdfCloseTimer = setTimeout(() => {
         const frame = document.getElementById('pdfFrame');
         frame.classList.remove('loaded');
