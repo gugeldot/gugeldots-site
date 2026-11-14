@@ -6,6 +6,10 @@ let currentSection = 0;
 const totalSections = 6;
 
 function scrollToSection(index) {
+    // Leaving the current section: collapse any open side panel
+    if (index !== currentSection && typeof closeSidebar === 'function') {
+        closeSidebar();
+    }
     currentSection = index;
     const container = document.getElementById('scrollContainer');
     const isMobile = window.isMobileDevice ? window.isMobileDevice() : window.innerWidth <= 768;

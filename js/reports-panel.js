@@ -17,6 +17,8 @@ function openReportsPanel() {
         syncReportsLanguage();
     }
 
+    if (typeof closeSidebar === 'function') closeSidebar();
+
     window.reportsOpen = true;
     stage.classList.add('reports-open');
     document.body.classList.add('reports-open');

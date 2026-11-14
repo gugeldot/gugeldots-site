@@ -8,12 +8,10 @@ const sidebarData = {
         content: `
             <h3>eLearnSecurity Junior Penetration Tester v2</h3>
             <p><strong>Completed:</strong> 2025<br><strong>Status:</strong> Certified</p>
-            <h3>About</h3>
-            <p>Entry-level practical certification covering fundamental penetration testing skills including network scanning, exploitation basics, and web application testing fundamentals.</p>
+            <p>Entry-level practical certification and my first one in offensive security. The exam is done in a lab, scanning networks, exploiting hosts and testing web applications.</p>
             <h3>Coverage</h3>
             <p>• Assessment methodologies<br>• Host and network auditing<br>• Web application testing basics<br>• Exploitation fundamentals<br>• Reporting essentials</p>
-            <h3>Achievement</h3>
-            <p>Foundation certification demonstrating core penetration testing competencies and readiness for advanced certifications like eCPPT.</p>
+            <p>It was the base for moving on to eCPPT.</p>
         `
     },
     penetration: {
@@ -65,8 +63,7 @@ const sidebarData = {
         content: `
             <h3>eLearnSecurity Certified Professional Penetration Tester</h3>
             <p><strong>Completed:</strong> Summer 2026<br><strong>Status:</strong> Certified</p>
-            <h3>About</h3>
-            <p>Practical, hands-on certification validating professional penetration testing skills with real-world exploitation focus.</p>
+            <p>Practical certification centered on real exploitation. It follows eJPTv2 and covers a full penetration test, from enumeration to the final report.</p>
             <h3>Coverage</h3>
             <p>• Penetration testing methodologies<br>• Network security assessment<br>• Web application testing<br>• Exploitation<br>• Post-exploitation<br>• Professional reporting</p>
         `
@@ -91,54 +88,61 @@ const sidebarData = {
         title: 'Junior Software Engineer - Indra ATM',
         content: `
             <h3>Indra ATM</h3>
-            <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Present</p>
+            <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Nov 2026 (6 months)</p>
             <p>Promoted to Junior Software Engineer within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
+        `
+    },
+    indraSwe1: {
+        title: 'Software Engineer I - Indra ATM',
+        content: `
+            <h3>Indra ATM</h3>
+            <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> Nov 2026 - Present</p>
+            <p>Promoted to Software Engineer I within Indra's Air Traffic Management division.</p>
+            <h3>Milestones</h3>
+            <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, cutting deployment time by up to 40%. It replaced manual, outdated emulation processes. Presented to management and adopted quickly and systematically.</p>
+            <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over UDP, MODBUS and SNMP. Used internally and for external validation; UK air traffic management companies will also use it.</p>
         `
     },
     master: {
         title: "Master's Degree in Cybersecurity",
         content: `
             <h3>Universidad Internacional de La Rioja (UNIR)</h3>
-            <p><strong>Completion:</strong> 2027<br><strong>Status:</strong> In Progress</p>
-            <h3>Thesis Project</h3>
-            <p><strong>Title:</strong> AI-Assisted DevSecOps System for Security Analysis Optimization in CI/CD</p>
-            <h3>Research Focus</h3>
-            <p>Developing intelligent pipeline integrating SAST, DAST, and container security with LLM assistance to reduce false positives and provide contextual analysis.</p>
+            <p><strong>Completion:</strong> 2027<br><strong>Status:</strong> In progress</p>
+            <p>Master's in Cybersecurity with a focus on OT/ICS security.</p>
+            <h3>Thesis</h3>
+            <p>An AI-assisted DevSecOps system for security analysis in CI/CD. The pipeline integrates SAST, DAST and container security, and uses an LLM to cut false positives and add context to each finding.</p>
             <h3>Technologies</h3>
             <p>Semgrep, OWASP ZAP, Trivy, GitHub Actions, Claude API, Python</p>
         `
     },
     cloud: {
-        title: 'Cloud Security Fundamentals',
+        title: 'Cloud Fundamentals',
         content: `
-            <h3>Azure & AWS Fundamentals</h3>
+            <h3>Azure and AWS fundamentals</h3>
             <p><strong>Timeline:</strong> 2027<br><strong>Status:</strong> Planned</p>
-            <h3>Certifications Planned</h3>
-            <p>• Microsoft Azure Fundamentals (AZ-900)<br>• AWS Certified Cloud Practitioner</p>
-            <h3>Learning Objectives</h3>
-            <p>Cloud security architectures, IAM, network security, and compliance frameworks across major cloud platforms.</p>
+            <p>Two entry-level certifications: Microsoft Azure Fundamentals (AZ-900) and AWS Certified Cloud Practitioner.</p>
+            <p>The goal is to understand cloud architectures, identity and access management, network security and compliance on the main platforms.</p>
         `
     },
     iso: {
         title: 'ISO 27001 Internal Auditor',
         content: `
-            <h3>Information Security Management Systems</h3>
+            <h3>Information security management systems</h3>
             <p><strong>Timeline:</strong> 2027<br><strong>Status:</strong> Planned</p>
-            <h3>Key Competencies</h3>
+            <p>Training to audit an ISO 27001 management system from the inside.</p>
+            <h3>Covers</h3>
             <p>• ISO 27001 requirements<br>• Risk assessment methodologies<br>• Internal audit planning<br>• Non-conformity identification<br>• Audit reporting</p>
-            <h3>Professional Value</h3>
-            <p>Bridges technical security with compliance and governance for organizational strategy.</p>
+            <p>It connects the technical side of security with compliance and governance.</p>
         `
     },
     ewptx: {
         title: 'eWPTx Certification',
         content: `
             <h3>Web Application Penetration Tester eXtreme</h3>
-            <p><strong>Timeline:</strong> Summer 2028 (after PhD Year 1)<br><strong>Status:</strong> Planned</p>
-            <h3>Advanced Web Security</h3>
-            <p>Advanced-level web application security testing with complex vulnerabilities and sophisticated exploitation.</p>
-            <h3>Technical Coverage</h3>
-            <p>• Advanced OWASP Top 10<br>• Authentication bypasses<br>• Client-side attacks<br>• Advanced SQLi<br>• API security<br>• Modern framework exploitation</p>
+            <p><strong>Timeline:</strong> Summer 2028, after PhD Year 1<br><strong>Status:</strong> Planned</p>
+            <p>Advanced web application testing, with complex vulnerabilities and more elaborate exploitation.</p>
+            <h3>Coverage</h3>
+            <p>• Advanced OWASP Top 10<br>• Authentication bypasses<br>• Client-side attacks<br>• Advanced SQL injection<br>• API security<br>• Modern framework exploitation</p>
         `
     },
     cpts: {
@@ -146,24 +150,18 @@ const sidebarData = {
         content: `
             <h3>HackTheBox Certified Penetration Testing Specialist</h3>
             <p><strong>Timeline:</strong> Summer 2029<br><strong>Status:</strong> Planned</p>
-            <h3>Practical, Hands-On Certification</h3>
-            <p>Full-scope penetration testing exam covering enumeration, exploitation, privilege escalation, Active Directory attacks and professional reporting.</p>
-            <h3>Why CPTS</h3>
-            <p>Complements OSCP with HackTheBox's own methodology and a strong focus on Active Directory environments, an area of continued practical interest.</p>
+            <p>Practical exam that covers a full penetration test: enumeration, exploitation, privilege escalation, Active Directory attacks and a professional report.</p>
+            <p>It complements OSCP with HackTheBox's own methodology and puts a lot of weight on Active Directory.</p>
         `
     },
     oscp: {
         title: 'OSCP Certification',
         content: `
             <h3>Offensive Security Certified Professional</h3>
-            <p><strong>Timeline:</strong> Under consideration<br><strong>Status:</strong> Planned</p>
-            <p>No committed date yet - depends on the actual workload of PhD Year 3.</p>
-            <h3>Industry Gold Standard</h3>
-            <p>Most rigorous penetration testing certification featuring 24-hour practical exam requiring successful compromise of multiple machines.</p>
-            <h3>Why OSCP</h3>
-            <p>Represents offensive security excellence. "Try Harder" methodology and practical focus invaluable for real-world pentesting.</p>
-            <h3>Career Impact</h3>
-            <p>Often required for senior penetration testing roles, demonstrates commitment to offensive security excellence.</p>
+            <p><strong>Timeline:</strong> No date yet<br><strong>Status:</strong> Planned</p>
+            <p>The date depends on the workload of PhD Year 3.</p>
+            <p>Offensive Security's flagship certification. The exam lasts 24 hours and requires compromising several machines.</p>
+            <p>It is often asked for in penetration testing roles.</p>
         `
     },
     phd1: {
@@ -265,31 +263,60 @@ const sidebarData = {
     }
 };
 
-function openSidebar(key) {
+// Must match the .sidebar-modal slide transition in css/styles.css (0.4s)
+const SIDEBAR_SLIDE_MS = 400;
+let currentSidebarKey = null;
+let sidebarSwapTimer = null;
+
+function showSidebar(key, data) {
     const sidebar = document.getElementById('sidebarModal');
     const content = document.getElementById('sidebarContent');
-    const mainWrapper = document.getElementById('mainWrapper');
+
+    content.innerHTML = `<h2>${data.title}</h2>${data.content}`;
+    sidebar.scrollTop = 0;
+    sidebar.classList.add('active');
+    currentSidebarKey = key;
+
+    // Prevent body scroll on mobile when sidebar is open
+    if (window.isMobileDevice && window.isMobileDevice()) {
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+// Clicking the item that is already open closes the panel. Clicking a
+// different one slides the current panel out, then slides the new one in.
+function openSidebar(key) {
+    const sidebar = document.getElementById('sidebarModal');
 
     // Try to get translated content first, fallback to original
     const data = (window.getSidebarContent && window.getSidebarContent(key)) || sidebarData[key];
+    if (!data || !data.content) return;
 
-    if (data) {
-        content.innerHTML = `<h2>${data.title}</h2>${data.content}`;
-        sidebar.classList.add('active');
-        mainWrapper.classList.add('sidebar-open');
+    clearTimeout(sidebarSwapTimer);
+    sidebarSwapTimer = null;
 
-        // Prevent body scroll on mobile when sidebar is open
-        if (window.isMobileDevice && window.isMobileDevice()) {
-            document.body.style.overflow = 'hidden';
-        }
+    const isOpen = sidebar.classList.contains('active');
+
+    if (isOpen && currentSidebarKey === key) {
+        closeSidebar();
+    } else if (isOpen) {
+        sidebar.classList.remove('active');
+        currentSidebarKey = null;
+        sidebarSwapTimer = setTimeout(() => {
+            sidebarSwapTimer = null;
+            showSidebar(key, data);
+        }, SIDEBAR_SLIDE_MS);
+    } else {
+        showSidebar(key, data);
     }
 }
 
 function closeSidebar() {
     const sidebar = document.getElementById('sidebarModal');
-    const mainWrapper = document.getElementById('mainWrapper');
+    clearTimeout(sidebarSwapTimer);
+    sidebarSwapTimer = null;
+    currentSidebarKey = null;
     sidebar.classList.remove('active');
-    mainWrapper.classList.remove('sidebar-open');
 
     // Restore body scroll
     document.body.style.overflow = '';
@@ -301,7 +328,7 @@ function initSidebarClickOutside() {
         const sidebar = document.getElementById('sidebarModal');
         if (sidebar.classList.contains('active') &&
             !sidebar.contains(e.target) &&
-            !e.target.closest('.skill-card, .timeline-item, .project-card')) {
+            !e.target.closest('.skill-card, .timeline-item, .project-card, .roadmap-checkpoint')) {
             closeSidebar();
         }
     });

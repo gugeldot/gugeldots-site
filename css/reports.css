@@ -343,18 +343,28 @@ body::before {
 
 /* ---------- PDF modal ---------- */
 
+/* Opens and closes with a transition instead of popping: the backdrop fades
+   and the window rises and scales in. visibility is delayed on close so the
+   exit animation still plays before the modal stops being interactive. */
 .pdf-modal {
-    display: none;
+    display: flex;
     position: fixed;
     inset: 0;
     z-index: 3000;
     background: rgba(0, 0, 0, 0.9);
     align-items: center;
     justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0s linear 0.3s;
 }
 
 .pdf-modal.active {
-    display: flex;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition: opacity 0.3s ease, visibility 0s;
 }
 
 .pdf-content {
@@ -367,6 +377,15 @@ body::before {
     overflow: hidden;
     display: flex;
     flex-direction: column;
+    transform: translateY(24px) scale(0.95);
+    opacity: 0;
+    transition: transform 0.3s ease-in, opacity 0.25s ease-in;
+}
+
+.pdf-modal.active .pdf-content {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease-out;
 }
 
 .pdf-header {
@@ -450,6 +469,24 @@ body::before {
     width: 100%;
     border: none;
     background: #fff;
+    /* Fades in once the PDF has loaded, so the white page never flashes
+       while the window is still animating in */
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.pdf-content iframe.loaded {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pdf-modal,
+    .pdf-modal.active,
+    .pdf-content,
+    .pdf-modal.active .pdf-content,
+    .pdf-content iframe {
+        transition: none;
+    }
 }
 
 /* ---------- Responsive ---------- */

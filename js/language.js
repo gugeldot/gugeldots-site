@@ -228,8 +228,19 @@ const sidebarTranslations = {
             title: 'Junior Software Engineer - Indra ATM',
             content: `
                 <h3>Indra ATM</h3>
-                <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Present</p>
+                <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Nov 2026 (6 months)</p>
                 <p>Promoted to Junior Software Engineer within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
+            `
+        },
+        indraSwe1: {
+            title: 'Software Engineer I - Indra ATM',
+            content: `
+                <h3>Indra ATM</h3>
+                <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> Nov 2026 - Present</p>
+                <p>Promoted to Software Engineer I within Indra's Air Traffic Management division.</p>
+                <h3>Milestones</h3>
+                <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, cutting deployment time by up to 40%. It replaced manual, outdated emulation processes. Presented to management and adopted quickly and systematically.</p>
+                <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over UDP, MODBUS and SNMP. Used internally and for external validation; UK air traffic management companies will also use it.</p>
             `
         }
     },
@@ -364,6 +375,88 @@ const sidebarTranslations = {
                 <p>Redacción y defensa de la tesis doctoral, cierre del programa.</p>
             `
         },
+        ejptv2: {
+            title: 'Certificación eJPTv2',
+            content: `
+                <h3>eLearnSecurity Junior Penetration Tester v2</h3>
+                <p><strong>Completada:</strong> 2025<br><strong>Estado:</strong> Certificado</p>
+                <p>Certificación práctica de nivel de entrada y la primera que hice en seguridad ofensiva. El examen se hace en un laboratorio: escanear redes, explotar equipos y probar aplicaciones web.</p>
+                <h3>Contenido</h3>
+                <p>• Metodologías de evaluación<br>• Auditoría de equipos y redes<br>• Fundamentos de pruebas web<br>• Fundamentos de explotación<br>• Elaboración de informes</p>
+                <p>Fue la base para dar el salto a eCPPT.</p>
+            `
+        },
+        ecppt: {
+            title: 'Certificación eCPPT',
+            content: `
+                <h3>eLearnSecurity Certified Professional Penetration Tester</h3>
+                <p><strong>Completada:</strong> Verano 2026<br><strong>Estado:</strong> Certificado</p>
+                <p>Certificación práctica centrada en la explotación real. Sigue a eJPTv2 y cubre un pentest completo, desde la enumeración hasta el informe final.</p>
+                <h3>Contenido</h3>
+                <p>• Metodologías de pentesting<br>• Evaluación de seguridad de redes<br>• Pruebas de aplicaciones web<br>• Explotación<br>• Post-explotación<br>• Informes profesionales</p>
+            `
+        },
+        master: {
+            title: 'Máster en Ciberseguridad',
+            content: `
+                <h3>Universidad Internacional de La Rioja (UNIR)</h3>
+                <p><strong>Finalización:</strong> 2027<br><strong>Estado:</strong> En curso</p>
+                <p>Máster en Ciberseguridad con enfoque en seguridad OT/ICS.</p>
+                <h3>TFM</h3>
+                <p>Un sistema DevSecOps asistido por IA para el análisis de seguridad en CI/CD. El pipeline integra SAST, DAST y seguridad de contenedores, y usa un LLM para reducir falsos positivos y dar contexto a cada hallazgo.</p>
+                <h3>Tecnologías</h3>
+                <p>Semgrep, OWASP ZAP, Trivy, GitHub Actions, Claude API, Python</p>
+            `
+        },
+        cloud: {
+            title: 'Fundamentos Cloud',
+            content: `
+                <h3>Fundamentos de Azure y AWS</h3>
+                <p><strong>Fecha:</strong> 2027<br><strong>Estado:</strong> Planeado</p>
+                <p>Dos certificaciones de nivel de entrada: Microsoft Azure Fundamentals (AZ-900) y AWS Certified Cloud Practitioner.</p>
+                <p>El objetivo es entender las arquitecturas cloud, la gestión de identidades y accesos, la seguridad de red y el cumplimiento normativo en las plataformas principales.</p>
+            `
+        },
+        iso: {
+            title: 'Auditor Interno ISO 27001',
+            content: `
+                <h3>Sistemas de gestión de seguridad de la información</h3>
+                <p><strong>Fecha:</strong> 2027<br><strong>Estado:</strong> Planeado</p>
+                <p>Formación para auditar desde dentro un sistema de gestión ISO 27001.</p>
+                <h3>Contenido</h3>
+                <p>• Requisitos de ISO 27001<br>• Metodologías de evaluación de riesgos<br>• Planificación de auditorías internas<br>• Identificación de no conformidades<br>• Informes de auditoría</p>
+                <p>Une la parte técnica de la seguridad con el cumplimiento y el gobierno.</p>
+            `
+        },
+        ewptx: {
+            title: 'Certificación eWPTx',
+            content: `
+                <h3>Web Application Penetration Tester eXtreme</h3>
+                <p><strong>Fecha:</strong> Verano 2028, tras el primer año de doctorado<br><strong>Estado:</strong> Planeado</p>
+                <p>Pruebas avanzadas de aplicaciones web, con vulnerabilidades complejas y una explotación más elaborada.</p>
+                <h3>Contenido</h3>
+                <p>• OWASP Top 10 avanzado<br>• Bypass de autenticación<br>• Ataques del lado cliente<br>• Inyección SQL avanzada<br>• Seguridad de APIs<br>• Explotación de frameworks modernos</p>
+            `
+        },
+        cpts: {
+            title: 'Certificación CPTS',
+            content: `
+                <h3>HackTheBox Certified Penetration Testing Specialist</h3>
+                <p><strong>Fecha:</strong> Verano 2029<br><strong>Estado:</strong> Planeado</p>
+                <p>Examen práctico que cubre un pentest completo: enumeración, explotación, escalada de privilegios, ataques a Active Directory e informe profesional.</p>
+                <p>Complementa a OSCP con la metodología propia de HackTheBox y da mucho peso a Active Directory.</p>
+            `
+        },
+        oscp: {
+            title: 'Certificación OSCP',
+            content: `
+                <h3>Offensive Security Certified Professional</h3>
+                <p><strong>Fecha:</strong> Sin fecha todavía<br><strong>Estado:</strong> Planeado</p>
+                <p>La fecha depende de la carga de trabajo del tercer año de doctorado.</p>
+                <p>La certificación estrella de Offensive Security. El examen dura 24 horas y exige comprometer varias máquinas.</p>
+                <p>Se pide con frecuencia en puestos de pentesting.</p>
+            `
+        },
         inta: {
             title: 'Becario en Ciberseguridad - INTA',
             content: `
@@ -384,8 +477,19 @@ const sidebarTranslations = {
             title: 'Ingeniero de Software Junior - Indra ATM',
             content: `
                 <h3>Indra ATM</h3>
-                <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Mayo 2026 - Actualidad</p>
+                <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Mayo 2026 - Nov 2026 (6 meses)</p>
                 <p>Promocionado a Ingeniero de Software Junior dentro de la división de Gestión de Tráfico Aéreo de Indra, continuando el desarrollo profesional en software mientras compagina la especialización en ciberseguridad.</p>
+            `
+        },
+        indraSwe1: {
+            title: 'Ingeniero de Software I - Indra ATM',
+            content: `
+                <h3>Indra ATM</h3>
+                <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Nov 2026 - Actualidad</p>
+                <p>Promocionado a Ingeniero de Software I dentro de la división de Gestión de Tráfico Aéreo de Indra.</p>
+                <h3>Hitos</h3>
+                <p><strong>Herramienta de despliegue local.</strong> Desarrollé una herramienta que automatiza el despliegue en local de nuestros cambios y reduce hasta un 40% el tiempo de despliegue. Sustituyó a procesos manuales y anticuados para emularlo. Se presentó al grupo directivo y se adoptó de forma rápida y sistematizada.</p>
+                <p><strong>Simulador de estado de radares.</strong> Desarrollé una herramienta que simula los mensajes de estado de distintos radares sobre UDP, MODBUS y SNMP. Se usa internamente y para validación externa; también la utilizarán empresas británicas de gestión de tráfico aéreo.</p>
             `
         }
     }
@@ -552,7 +656,7 @@ function getSidebarContent(key) {
         return sidebarTranslations[currentLanguage][key];
     }
     // Fallback to original sidebarData from sidebar.js
-    return window.sidebarData && window.sidebarData[key] ? window.sidebarData[key] : { title: '', content: '' };
+    return typeof sidebarData !== 'undefined' && sidebarData[key] ? sidebarData[key] : null;
 }
 
 // Make functions globally accessible

@@ -128,9 +128,14 @@ function applyReportsLanguage() {
     renderReports();
 }
 
+let pdfCloseTimer = null;
+
 function openPdfModal(name, pdf, sha256) {
+    clearTimeout(pdfCloseTimer);
+    const frame = document.getElementById('pdfFrame');
+    frame.classList.remove('loaded');
     document.getElementById('pdfTitle').textContent = name;
-    document.getElementById('pdfFrame').src = pdf;
+    frame.src = pdf;
     document.getElementById('pdfOpen').href = pdf;
     document.getElementById('pdfDownload').href = pdf;
     document.getElementById('pdfModal').classList.add('active');
@@ -140,8 +145,14 @@ function openPdfModal(name, pdf, sha256) {
 
 function closePdfModal() {
     document.getElementById('pdfModal').classList.remove('active');
-    document.getElementById('pdfFrame').src = 'about:blank';
     document.body.style.overflow = '';
+    // Blank the iframe only after the exit animation, or it would flash empty
+    clearTimeout(pdfCloseTimer);
+    pdfCloseTimer = setTimeout(() => {
+        const frame = document.getElementById('pdfFrame');
+        frame.classList.remove('loaded');
+        frame.src = 'about:blank';
+    }, 350);
 }
 
 function copyChecksum() {
@@ -182,6 +193,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     document.getElementById('pdfChecksum').addEventListener('click', copyChecksum);
+
+    document.getElementById('pdfFrame').addEventListener('load', e => {
+        if (e.target.getAttribute('src') !== 'about:blank') e.target.classList.add('loaded');
+    });
 
     const embedded = document.documentElement.classList.contains('embed') && window.parent !== window;
     const closeParentPanel = () => window.parent.postMessage({ type: 'close-reports' }, '*');

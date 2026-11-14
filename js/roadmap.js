@@ -66,13 +66,28 @@ const careerLanes = [
                 shortTitleEs: 'Ing. Software Jr.',
                 org: 'Indra ATM',
                 orgEs: 'Indra ATM',
-                dateLabel: 'May 2026 - Present',
-                dateLabelEs: 'Mayo 2026 - Actualidad',
+                dateLabel: 'May - Nov 2026',
+                dateLabelEs: 'Mayo - Nov 2026',
                 t: 2026.333,
-                status: 'in-progress',
-                icon: '»',
+                status: 'completed',
                 description: 'Full-time software engineering role at Indra ATM',
                 descriptionEs: 'Puesto a tiempo completo como ingeniero de software en Indra ATM'
+            },
+            {
+                key: 'indraSwe1',
+                title: 'Software Engineer I',
+                titleEs: 'Ingeniero de Software I',
+                shortTitle: 'SWE I',
+                shortTitleEs: 'Ing. Software I',
+                org: 'Indra ATM',
+                orgEs: 'Indra ATM',
+                dateLabel: 'Nov 2026 - Present',
+                dateLabelEs: 'Nov 2026 - Actualidad',
+                t: 2026.833,
+                status: 'in-progress',
+                icon: '»',
+                description: 'Promoted to Software Engineer I. Built a local deployment tool (up to 40% faster) and a radar status simulator (UDP, MODBUS, SNMP)',
+                descriptionEs: 'Ascenso a Ingeniero de Software I. Desarrollo de una herramienta de despliegue local (hasta un 40% más rápido) y de un simulador de estado de radares (UDP, MODBUS, SNMP)'
             }
         ]
     },

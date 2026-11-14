@@ -157,10 +157,6 @@ body::before {
     transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-.main-wrapper.sidebar-open {
-    transform: translateX(-400px);
-}
-
 .scroll-container {
     display: flex;
     height: 100vh;
@@ -459,6 +455,8 @@ body::before {
     text-transform: uppercase;
     letter-spacing: 1px;
     white-space: nowrap;
+    /* Below any hovered checkpoint, so its tooltip is never covered by it */
+    z-index: 1;
 }
 
 .roadmap-checkpoints {
@@ -475,6 +473,13 @@ body::before {
     transform: translate(-50%, -50%);
     cursor: pointer;
     transition: all 0.3s;
+}
+
+/* The checkpoint's transform makes it its own stacking context, so the
+   tooltip's z-index only works inside it - raise the whole checkpoint on
+   hover so the tooltip draws above the PRESENT label and other nodes. */
+.roadmap-checkpoint:hover {
+    z-index: 10;
 }
 
 .checkpoint-marker {
@@ -1351,10 +1356,6 @@ body::before {
     .sidebar-modal {
         width: 100%;
         right: -100%;
-    }
-
-    .main-wrapper.sidebar-open {
-        transform: translateX(-100%);
     }
 }
 
