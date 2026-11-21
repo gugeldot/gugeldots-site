@@ -771,20 +771,30 @@ body::before {
    ========================================================================== */
 
 .platform-links {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    /* One box = 313px wide. The row is centered and may stick out of the content column. */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 1rem;
     margin-top: 2rem;
-    max-width: 1300px;
-    margin-left: auto;
-    margin-right: auto;
+    width: min(1650px, 100vw - 3rem);
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@media (max-width: 1699px) {
+    /* three per row, the rest centered below */
+    .platform-links { width: min(1000px, 100vw - 3rem); }
 }
 
 @media (max-width: 1100px) {
-    .platform-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .platform-links { width: auto; left: 0; transform: none; }
+    .platform-badge { flex: 0 1 calc(50% - 0.5rem); }
 }
 
 .platform-badge {
+    flex: 0 0 313px;
     display: flex;
     align-items: center;
     gap: 1.2rem;
@@ -1726,6 +1736,9 @@ body.mobile-layout .tech-tag {
 
 /* Platform badges mobile - Compact version */
 body.mobile-layout .platform-links {
+    width: auto;
+    left: 0;
+    transform: none;
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
@@ -1733,6 +1746,7 @@ body.mobile-layout .platform-links {
 }
 
 body.mobile-layout .platform-badge {
+    flex: 0 0 auto;
     padding: 0.8rem;
     flex-direction: row;
     align-items: center;
