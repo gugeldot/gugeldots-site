@@ -528,6 +528,26 @@ body::before {
     }
 }
 
+/* Highlighted keywords inside node descriptions / sidebar text */
+.kw {
+    color: #ff4d4d;
+    font-weight: 600;
+}
+
+/* Academic milestone (awards): gold star marker */
+.checkpoint--milestone .checkpoint-marker {
+    background: linear-gradient(135deg, #ffd54f, #ff9800);
+    border: 3px solid #ffe082;
+    color: #fff;
+    box-shadow: 0 0 22px rgba(255, 193, 7, 0.65);
+}
+
+.checkpoint--milestone .checkpoint-status {
+    background: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+    border: 1px solid #ffc107;
+}
+
 .checkpoint-marker:hover {
     transform: scale(1.2);
 }

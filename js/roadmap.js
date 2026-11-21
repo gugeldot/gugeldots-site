@@ -40,7 +40,7 @@ const careerLanes = [
                 dateLabelEs: 'Sep - Nov 2025',
                 t: 2025.667,
                 status: 'completed',
-                description: 'Cybersecurity internship at Spain\'s national aerospace research institute',
+                description: '<span class="kw">Cybersecurity</span> internship at Spain\'s national aerospace research institute',
                 descriptionEs: 'Prácticas de ciberseguridad en el instituto nacional de técnica aeroespacial'
             },
             {
@@ -86,8 +86,8 @@ const careerLanes = [
                 t: 2026.833,
                 status: 'in-progress',
                 icon: '»',
-                description: 'Promoted to Software Engineer I. Built a local deployment tool (up to 40% faster) and a radar status simulator (UDP, MODBUS, SNMP)',
-                descriptionEs: 'Ascenso a Ingeniero de Software I. Desarrollo de una herramienta de despliegue local (hasta un 40% más rápido) y de un simulador de estado de radares (UDP, MODBUS, SNMP)'
+                description: 'Promoted to <span class="kw">Software Engineer I</span>. Built a local deployment tool (<span class="kw">up to 40% faster</span>) and a radar status simulator (<span class="kw">UDP</span>, <span class="kw">MODBUS</span>, <span class="kw">SNMP</span>)',
+                descriptionEs: 'Ascenso a <span class="kw">Ingeniero de Software I</span>. Desarrollo de una herramienta de despliegue local (<span class="kw">hasta un 40% más rápido</span>) y de un simulador de estado de radares (<span class="kw">UDP</span>, <span class="kw">MODBUS</span>, <span class="kw">SNMP</span>)'
             }
         ]
     },
@@ -106,8 +106,25 @@ const careerLanes = [
                 dateLabelEs: '2026',
                 t: 2026.5,
                 status: 'completed',
-                description: 'Information Systems Engineering from Universidad de Alcalá',
-                descriptionEs: 'Ingeniería de Sistemas de Información por la Universidad de Alcalá'
+                description: 'Degree in <span class="kw">Information Systems Engineering</span> from Universidad de Alcalá. Thesis on BadUSB analysis, graded <span class="kw">10/10</span>',
+                descriptionEs: 'Grado en <span class="kw">Ingeniería de Sistemas de Información</span> por la Universidad de Alcalá. TFG sobre análisis de BadUSB, calificado con <span class="kw">10/10</span>'
+            },
+            {
+                key: 'awardGrado',
+                title: 'Extraordinary Degree Award',
+                titleEs: 'Premio Extraordinario de Grado',
+                shortTitle: 'Extraordinary Award',
+                shortTitleEs: 'Premio Extraordinario',
+                org: 'EPS - UAH',
+                orgEs: 'EPS - UAH',
+                dateLabel: 'Nov 2026',
+                dateLabelEs: 'Nov 2026',
+                t: 2026.8,
+                status: 'completed',
+                milestone: true,
+                icon: '★',
+                description: 'Extraordinary Award for the Bachelor\'s in Information Systems Engineering, granted for an <span class="kw">excellent academic record</span>',
+                descriptionEs: 'Premio Extraordinario del Grado en Ingeniería en Sistemas de la Información, concedido por una <span class="kw">excelente trayectoria académica</span>'
             },
             {
                 key: 'master',
@@ -775,6 +792,7 @@ function createDesktopCheckpoint(node, x, y, canvasWidth) {
     checkpoint.classList.add('roadmap-checkpoint');
     checkpoint.classList.add(`status-${node.status}`);
     if (node.tbd) checkpoint.classList.add('checkpoint--tbd');
+            if (node.milestone) checkpoint.classList.add('checkpoint--milestone');
     if (typeof canvasWidth === 'number') {
         if (x < TOOLTIP_EDGE_THRESHOLD) {
             checkpoint.classList.add('tooltip-start');
@@ -810,6 +828,7 @@ function buildMobileRoadmap(checkpointsContainer) {
             checkpoint.classList.add('roadmap-checkpoint');
             checkpoint.classList.add(`status-${node.status}`);
             if (node.tbd) checkpoint.classList.add('checkpoint--tbd');
+            if (node.milestone) checkpoint.classList.add('checkpoint--milestone');
             if (index === 0) checkpoint.classList.add('lane-first');
             if (careerRoadmapRevealed) checkpoint.classList.add('revealed');
 

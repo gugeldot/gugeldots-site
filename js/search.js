@@ -32,6 +32,27 @@ const searchableContent = [
     { term: 'TryHackMe', section: 3, desc: 'Level Guru • Top 2% • 180+ rooms' },
     { term: 'Reports', section: 3, desc: 'HTB pentest writeups and reports, made with SysReptor', openReports: true },
     { term: 'SysReptor', section: 3, desc: 'Self-hosted reporting platform used to write these reports', openReports: true },
+    // Career / education (roadmap)
+    { term: 'Software Engineer I', section: 2, desc: 'Current role at Indra ATM (SWE I)', aliases: ['swe', 'ingeniero de software', 'promotion', 'ascenso'] },
+    { term: 'Air Traffic Management', section: 2, desc: 'Indra ATM division, radar and ATM software', aliases: ['atm', 'radar', 'tráfico aéreo', 'trafico aereo'] },
+    { term: 'Local Deployment Tool', section: 2, desc: 'Cuts deployment time by up to 40%', aliases: ['despliegue', 'deployment', 'emulation'] },
+    { term: 'Radar Status Simulator', section: 2, desc: 'Simulates radar status over UDP, MODBUS and SNMP', aliases: ['udp', 'snmp', 'simulador', 'radares'] },
+    { term: 'Bachelor\'s Degree', section: 2, desc: 'Information Systems Engineering, Universidad de Alcalá', aliases: ['grado', 'degree', 'uah', 'universidad de alcalá', 'alcala', 'systems information engineering'] },
+    { term: 'Extraordinary Award', section: 2, desc: 'Premio Extraordinario de Grado (Nov 2026)', aliases: ['premio', 'award', 'milestone', 'academic'] },
+    { term: 'Bachelor\'s Thesis', section: 2, desc: 'BadUSB analysis, graded 10/10', aliases: ['tfg', 'thesis', 'tesis'] },
+    { term: 'Master\'s Thesis', section: 2, desc: 'AI-assisted DevSecOps system for CI/CD', aliases: ['tfm', 'tesis de máster'] },
+    { term: 'Roadmap', section: 2, desc: 'Career timeline: work, education and certifications', aliases: ['timeline', 'hoja de ruta', 'career', 'carrera'] },
+    { term: 'Certifications', section: 2, desc: 'Completed and planned certifications', aliases: ['certificaciones', 'certs'] },
+    { term: 'Doctorate', section: 2, desc: 'PhD in Cybersecurity, 2027-2032', aliases: ['doctorado', 'phd'] },
+    { term: 'Active Directory', section: 2, desc: 'Core topic in CPTS and OSCP', aliases: ['ad'] },
+    { term: 'AZ-900', section: 2, desc: 'Azure Fundamentals certification', aliases: ['cloud'] },
+    // Projects / tools
+    { term: 'SAST / DAST', section: 3, desc: 'Static and dynamic security testing in the DevSecOps pipeline', aliases: ['sast', 'dast', 'semgrep', 'owasp zap', 'zap', 'trivy', 'gitleaks', 'ci/cd'] },
+    { term: 'LLM', section: 3, desc: 'Claude API used to triage findings and cut false positives', aliases: ['claude', 'ai', 'ia', 'false positives', 'falsos positivos'] },
+    { term: 'Fuzzing', section: 3, desc: 'Protocol fuzzing research (IRONGATE)', aliases: ['fuzzer', 'plc', 'scada'] },
+    { term: 'HID / USB', section: 3, desc: 'USB HID emulation devices and BadUSB detection', aliases: ['usb', 'hid', 'hardware', 'firmware'] },
+    { term: 'Cybersecurity', section: 1, desc: 'Offensive security, OT/ICS and DevSecOps', aliases: ['ciberseguridad', 'security', 'seguridad', 'pentest', 'pentesting'] },
+    { term: 'Contact', section: 5, desc: 'GitHub, LinkedIn and email', aliases: ['contacto', 'linkedin', 'email', 'gmail'] },
 ];
 
 function typewriterPlaceholder(element, text, speed = 100) {
@@ -119,7 +140,8 @@ function initSearch() {
 
         const matches = searchableContent.filter(item =>
             item.term.toLowerCase().includes(query) ||
-            item.desc.toLowerCase().includes(query)
+            item.desc.toLowerCase().includes(query) ||
+            (item.aliases || []).some(a => a.includes(query))
         );
 
         if (matches.length > 0) {

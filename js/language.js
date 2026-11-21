@@ -122,16 +122,25 @@ const sidebarTranslations = {
                 <p>Developing an AI-assisted DevSecOps system as part of master's thesis to explore automation in security analysis.</p>
             `
         },
-        tfg: {
-            title: "Bachelor's Thesis: BadUSB Analysis",
+        awardGrado: {
+            title: 'Extraordinary Degree Award',
             content: `
-                <h3>Universidad de Alcalá | 2026</h3>
-                <p><strong>Grade:</strong> 10/10 (Honors)</p>
-                <p>Comprehensive research on HID emulation devices analyzing attack vectors and mitigation strategies.</p>
-                <h3>Research Focus</h3>
-                <p>• Attack vector analysis<br>• Firmware reverse engineering<br>• Detection mechanisms<br>• Behavioral analysis<br>• Mitigation strategies</p>
-                <h3>Results</h3>
-                <p>Proposed detection framework based on behavioral analysis of USB devices.</p>
+                <h3>Escuela Politécnica Superior - Universidad de Alcalá</h3>
+                <p><strong>Granted:</strong> Nov 2026<br><strong>Ceremony:</strong> March 11, 2027, EPS Salón de Actos</p>
+                <p>After the meeting of the Teaching Commission for the 25/26 academic year, I was awarded the <span class="kw">Extraordinary Award</span> for the Bachelor's in Information Systems Engineering, as a result of my <span class="kw">excellent academic record</span>.</p>
+            `
+        },
+        tfg: {
+            title: "Bachelor's Degree in Information Systems Engineering",
+            content: `
+                <h3>Escuela Politécnica Superior - Universidad de Alcalá</h3>
+                <p><strong>Completed:</strong> 2026<br><strong>Status:</strong> Graduated</p>
+                <p>Degree in <span class="kw">Information Systems Engineering</span> at the Universidad de Alcalá, finished with an <span class="kw">Extraordinary Award</span> for the academic record.</p>
+                <h3>Bachelor's Thesis: BadUSB Analysis</h3>
+                <p><strong>Grade:</strong> <span class="kw">10/10</span></p>
+                <p>Analysis of BadUSB attacks, where USB devices pose as keyboards (HID), and how to detect and mitigate them.</p>
+                <p>• Firmware analysis<br>• Protocol-level USB traffic analysis<br>• OS behavior monitoring<br>• Mitigation effectiveness testing</p>
+                <p>Result: a detection approach based on behavioral analysis of USB device activity.</p>
             `
         },
         tfm: {
@@ -213,7 +222,7 @@ const sidebarTranslations = {
             content: `
                 <h3>Instituto Nacional de Técnica Aeroespacial «Esteban Terradas»</h3>
                 <p><strong>Type:</strong> Internship<br><strong>Duration:</strong> Sep 2025 - Nov 2025 (3 months)</p>
-                <p>First hands-on cybersecurity experience within Spain's national aerospace research institute, gaining exposure to security practices in a critical, high-assurance environment.</p>
+                <p>First <span class="kw">hands-on cybersecurity</span> experience within Spain's national aerospace research institute, gaining exposure to security practices in a critical, high-assurance environment.</p>
             `
         },
         indraIntern: {
@@ -229,7 +238,7 @@ const sidebarTranslations = {
             content: `
                 <h3>Indra ATM</h3>
                 <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Nov 2026 (6 months)</p>
-                <p>Promoted to Junior Software Engineer within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
+                <p>Promoted to <span class="kw">Junior Software Engineer</span> within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
             `
         },
         indraSwe1: {
@@ -237,10 +246,10 @@ const sidebarTranslations = {
             content: `
                 <h3>Indra ATM</h3>
                 <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> Nov 2026 - Present</p>
-                <p>Promoted to Software Engineer I within Indra's Air Traffic Management division.</p>
+                <p>Promoted to <span class="kw">Software Engineer I</span> within Indra's Air Traffic Management division.</p>
                 <h3>Milestones</h3>
-                <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, cutting deployment time by up to 40%. It replaced manual, outdated emulation processes. Presented to management and adopted quickly and systematically.</p>
-                <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over UDP, MODBUS and SNMP. Used internally and for external validation; UK air traffic management companies will also use it.</p>
+                <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, <span class="kw">cutting deployment time by up to 40%</span>. It replaced manual, outdated emulation processes. Presented to management and <span class="kw">adopted quickly and systematically</span>.</p>
+                <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over <span class="kw">UDP</span>, <span class="kw">MODBUS</span> and <span class="kw">SNMP</span>. Used internally and for <span class="kw">external validation</span>; <span class="kw">UK air traffic management companies</span> will also use it.</p>
             `
         }
     },
@@ -289,16 +298,25 @@ const sidebarTranslations = {
                 <p>Desarrollando un sistema DevSecOps asistido por IA como parte de la tesis de máster para explorar automatización en análisis de seguridad.</p>
             `
         },
-        tfg: {
-            title: "TFG: Análisis de BadUSB",
+        awardGrado: {
+            title: 'Premio Extraordinario de Grado',
             content: `
-                <h3>Universidad de Alcalá | 2026</h3>
-                <p><strong>Calificación:</strong> 10/10 (Matrícula de Honor)</p>
-                <p>Investigación exhaustiva sobre dispositivos de emulación HID analizando vectores de ataque y estrategias de mitigación.</p>
-                <h3>Enfoque de Investigación</h3>
-                <p>• Análisis de vectores de ataque<br>• Ingeniería inversa de firmware<br>• Mecanismos de detección<br>• Análisis de comportamiento<br>• Estrategias de mitigación</p>
-                <h3>Resultados</h3>
-                <p>Marco de detección propuesto basado en análisis de comportamiento de dispositivos USB.</p>
+                <h3>Escuela Politécnica Superior - Universidad de Alcalá</h3>
+                <p><strong>Concedido:</strong> Nov 2026<br><strong>Entrega:</strong> 11 de marzo de 2027, Salón de Actos de la EPS</p>
+                <p>Tras la reunión de la Comisión Docente del curso académico 25/26, se me concedió el <span class="kw">Premio Extraordinario</span> del Grado en Ingeniería en Sistemas de la Información, como resultado de mi <span class="kw">excelente trayectoria académica</span>.</p>
+            `
+        },
+        tfg: {
+            title: "Grado en Ingeniería de Sistemas de la Información",
+            content: `
+                <h3>Escuela Politécnica Superior - Universidad de Alcalá</h3>
+                <p><strong>Finalizado:</strong> 2026<br><strong>Estado:</strong> Titulado</p>
+                <p>Grado en <span class="kw">Ingeniería de Sistemas de la Información</span> por la Universidad de Alcalá, terminado con <span class="kw">Premio Extraordinario</span> por el expediente académico.</p>
+                <h3>TFG: Análisis de BadUSB</h3>
+                <p><strong>Calificación:</strong> <span class="kw">10/10</span></p>
+                <p>Análisis de ataques BadUSB, en los que un dispositivo USB se hace pasar por un teclado (HID), y cómo detectarlos y mitigarlos.</p>
+                <p>• Análisis de firmware<br>• Análisis de tráfico USB a nivel de protocolo<br>• Monitorización del comportamiento del SO<br>• Pruebas de eficacia de la mitigación</p>
+                <p>Resultado: un enfoque de detección basado en el análisis de comportamiento de dispositivos USB.</p>
             `
         },
         tfm: {
@@ -380,7 +398,7 @@ const sidebarTranslations = {
             content: `
                 <h3>eLearnSecurity Junior Penetration Tester v2</h3>
                 <p><strong>Completada:</strong> 2025<br><strong>Estado:</strong> Certificado</p>
-                <p>Certificación práctica de nivel de entrada y la primera que hice en seguridad ofensiva. El examen se hace en un laboratorio: escanear redes, explotar equipos y probar aplicaciones web.</p>
+                <p>Certificación práctica de nivel de entrada y <span class="kw">la primera que hice en seguridad ofensiva</span>. El examen se hace en un laboratorio: escanear redes, explotar equipos y probar aplicaciones web.</p>
                 <h3>Contenido</h3>
                 <p>• Metodologías de evaluación<br>• Auditoría de equipos y redes<br>• Fundamentos de pruebas web<br>• Fundamentos de explotación<br>• Elaboración de informes</p>
                 <p>Fue la base para dar el salto a eCPPT.</p>
@@ -391,7 +409,7 @@ const sidebarTranslations = {
             content: `
                 <h3>eLearnSecurity Certified Professional Penetration Tester</h3>
                 <p><strong>Completada:</strong> Verano 2026<br><strong>Estado:</strong> Certificado</p>
-                <p>Certificación práctica centrada en la explotación real. Sigue a eJPTv2 y cubre un pentest completo, desde la enumeración hasta el informe final.</p>
+                <p>Certificación práctica centrada en la explotación real. Sigue a eJPTv2 y cubre un <span class="kw">pentest completo</span>, desde la enumeración hasta el informe final.</p>
                 <h3>Contenido</h3>
                 <p>• Metodologías de pentesting<br>• Evaluación de seguridad de redes<br>• Pruebas de aplicaciones web<br>• Explotación<br>• Post-explotación<br>• Informes profesionales</p>
             `
@@ -403,7 +421,7 @@ const sidebarTranslations = {
                 <p><strong>Finalización:</strong> 2027<br><strong>Estado:</strong> En curso</p>
                 <p>Máster en Ciberseguridad con enfoque en seguridad OT/ICS.</p>
                 <h3>TFM</h3>
-                <p>Un sistema DevSecOps asistido por IA para el análisis de seguridad en CI/CD. El pipeline integra SAST, DAST y seguridad de contenedores, y usa un LLM para reducir falsos positivos y dar contexto a cada hallazgo.</p>
+                <p>Un sistema DevSecOps asistido por IA para el análisis de seguridad en CI/CD. El pipeline integra SAST, DAST y seguridad de contenedores, y usa un LLM para <span class="kw">reducir falsos positivos</span> y dar contexto a cada hallazgo.</p>
                 <h3>Tecnologías</h3>
                 <p>Semgrep, OWASP ZAP, Trivy, GitHub Actions, Claude API, Python</p>
             `
@@ -444,7 +462,7 @@ const sidebarTranslations = {
                 <h3>HackTheBox Certified Penetration Testing Specialist</h3>
                 <p><strong>Fecha:</strong> Verano 2029<br><strong>Estado:</strong> Planeado</p>
                 <p>Examen práctico que cubre un pentest completo: enumeración, explotación, escalada de privilegios, ataques a Active Directory e informe profesional.</p>
-                <p>Complementa a OSCP con la metodología propia de HackTheBox y da mucho peso a Active Directory.</p>
+                <p>Complementa a OSCP con la metodología propia de HackTheBox y da mucho peso a <span class="kw">Active Directory</span>.</p>
             `
         },
         oscp: {
@@ -453,7 +471,7 @@ const sidebarTranslations = {
                 <h3>Offensive Security Certified Professional</h3>
                 <p><strong>Fecha:</strong> Sin fecha todavía<br><strong>Estado:</strong> Planeado</p>
                 <p>La fecha depende de la carga de trabajo del tercer año de doctorado.</p>
-                <p>La certificación estrella de Offensive Security. El examen dura 24 horas y exige comprometer varias máquinas.</p>
+                <p>La <span class="kw">certificación estrella</span> de Offensive Security. El examen dura <span class="kw">24 horas</span> y exige comprometer varias máquinas.</p>
                 <p>Se pide con frecuencia en puestos de pentesting.</p>
             `
         },
@@ -462,7 +480,7 @@ const sidebarTranslations = {
             content: `
                 <h3>Instituto Nacional de Técnica Aeroespacial «Esteban Terradas»</h3>
                 <p><strong>Tipo:</strong> Prácticas<br><strong>Duración:</strong> Sep 2025 - Nov 2025 (3 meses)</p>
-                <p>Primera experiencia práctica en ciberseguridad dentro del instituto nacional de técnica aeroespacial, con exposición a prácticas de seguridad en un entorno crítico de alta exigencia.</p>
+                <p>Primera <span class="kw">experiencia práctica en ciberseguridad</span> dentro del instituto nacional de técnica aeroespacial, con exposición a prácticas de seguridad en un entorno crítico de alta exigencia.</p>
             `
         },
         indraIntern: {
@@ -478,7 +496,7 @@ const sidebarTranslations = {
             content: `
                 <h3>Indra ATM</h3>
                 <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Mayo 2026 - Nov 2026 (6 meses)</p>
-                <p>Promocionado a Ingeniero de Software Junior dentro de la división de Gestión de Tráfico Aéreo de Indra, continuando el desarrollo profesional en software mientras compagina la especialización en ciberseguridad.</p>
+                <p>Promocionado a <span class="kw">Ingeniero de Software Junior</span> dentro de la división de Gestión de Tráfico Aéreo de Indra, continuando el desarrollo profesional en software mientras compagina la especialización en ciberseguridad.</p>
             `
         },
         indraSwe1: {
@@ -486,10 +504,10 @@ const sidebarTranslations = {
             content: `
                 <h3>Indra ATM</h3>
                 <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Nov 2026 - Actualidad</p>
-                <p>Promocionado a Ingeniero de Software I dentro de la división de Gestión de Tráfico Aéreo de Indra.</p>
+                <p>Promocionado a <span class="kw">Ingeniero de Software I</span> dentro de la división de Gestión de Tráfico Aéreo de Indra.</p>
                 <h3>Hitos</h3>
-                <p><strong>Herramienta de despliegue local.</strong> Desarrollé una herramienta que automatiza el despliegue en local de nuestros cambios y reduce hasta un 40% el tiempo de despliegue. Sustituyó a procesos manuales y anticuados para emularlo. Se presentó al grupo directivo y se adoptó de forma rápida y sistematizada.</p>
-                <p><strong>Simulador de estado de radares.</strong> Desarrollé una herramienta que simula los mensajes de estado de distintos radares sobre UDP, MODBUS y SNMP. Se usa internamente y para validación externa; también la utilizarán empresas británicas de gestión de tráfico aéreo.</p>
+                <p><strong>Herramienta de despliegue local.</strong> Desarrollé una herramienta que automatiza el despliegue en local de nuestros cambios y <span class="kw">reduce hasta un 40% el tiempo de despliegue</span>. Sustituyó a procesos manuales y anticuados para emularlo. Se presentó al grupo directivo y <span class="kw">se adoptó de forma rápida y sistematizada</span>.</p>
+                <p><strong>Simulador de estado de radares.</strong> Desarrollé una herramienta que simula los mensajes de estado de distintos radares sobre <span class="kw">UDP</span>, <span class="kw">MODBUS</span> y <span class="kw">SNMP</span>. Se usa internamente y para <span class="kw">validación externa</span>; también la utilizarán <span class="kw">empresas británicas de gestión de tráfico aéreo</span>.</p>
             `
         }
     }

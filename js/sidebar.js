@@ -8,7 +8,7 @@ const sidebarData = {
         content: `
             <h3>eLearnSecurity Junior Penetration Tester v2</h3>
             <p><strong>Completed:</strong> 2025<br><strong>Status:</strong> Certified</p>
-            <p>Entry-level practical certification and my first one in offensive security. The exam is done in a lab, scanning networks, exploiting hosts and testing web applications.</p>
+            <p>Entry-level practical certification and <span class="kw">my first one in offensive security</span>. The exam is done in a lab, scanning networks, exploiting hosts and testing web applications.</p>
             <h3>Coverage</h3>
             <p>• Assessment methodologies<br>• Host and network auditing<br>• Web application testing basics<br>• Exploitation fundamentals<br>• Reporting essentials</p>
             <p>It was the base for moving on to eCPPT.</p>
@@ -63,7 +63,7 @@ const sidebarData = {
         content: `
             <h3>eLearnSecurity Certified Professional Penetration Tester</h3>
             <p><strong>Completed:</strong> Summer 2026<br><strong>Status:</strong> Certified</p>
-            <p>Practical certification centered on real exploitation. It follows eJPTv2 and covers a full penetration test, from enumeration to the final report.</p>
+            <p>Practical certification centered on real exploitation. It follows eJPTv2 and covers a <span class="kw">full penetration test</span>, from enumeration to the final report.</p>
             <h3>Coverage</h3>
             <p>• Penetration testing methodologies<br>• Network security assessment<br>• Web application testing<br>• Exploitation<br>• Post-exploitation<br>• Professional reporting</p>
         `
@@ -73,7 +73,7 @@ const sidebarData = {
         content: `
             <h3>Instituto Nacional de Técnica Aeroespacial «Esteban Terradas»</h3>
             <p><strong>Type:</strong> Internship<br><strong>Duration:</strong> Sep 2025 - Nov 2025 (3 months)</p>
-            <p>First hands-on cybersecurity experience within Spain's national aerospace research institute, gaining exposure to security practices in a critical, high-assurance environment.</p>
+            <p>First <span class="kw">hands-on cybersecurity</span> experience within Spain's national aerospace research institute, gaining exposure to security practices in a critical, high-assurance environment.</p>
         `
     },
     indraIntern: {
@@ -89,7 +89,7 @@ const sidebarData = {
         content: `
             <h3>Indra ATM</h3>
             <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Nov 2026 (6 months)</p>
-            <p>Promoted to Junior Software Engineer within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
+            <p>Promoted to <span class="kw">Junior Software Engineer</span> within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
         `
     },
     indraSwe1: {
@@ -97,10 +97,10 @@ const sidebarData = {
         content: `
             <h3>Indra ATM</h3>
             <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> Nov 2026 - Present</p>
-            <p>Promoted to Software Engineer I within Indra's Air Traffic Management division.</p>
+            <p>Promoted to <span class="kw">Software Engineer I</span> within Indra's Air Traffic Management division.</p>
             <h3>Milestones</h3>
-            <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, cutting deployment time by up to 40%. It replaced manual, outdated emulation processes. Presented to management and adopted quickly and systematically.</p>
-            <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over UDP, MODBUS and SNMP. Used internally and for external validation; UK air traffic management companies will also use it.</p>
+            <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, <span class="kw">cutting deployment time by up to 40%</span>. It replaced manual, outdated emulation processes. Presented to management and <span class="kw">adopted quickly and systematically</span>.</p>
+            <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over <span class="kw">UDP</span>, <span class="kw">MODBUS</span> and <span class="kw">SNMP</span>. Used internally and for <span class="kw">external validation</span>; <span class="kw">UK air traffic management companies</span> will also use it.</p>
         `
     },
     master: {
@@ -110,7 +110,7 @@ const sidebarData = {
             <p><strong>Completion:</strong> 2027<br><strong>Status:</strong> In progress</p>
             <p>Master's in Cybersecurity with a focus on OT/ICS security.</p>
             <h3>Thesis</h3>
-            <p>An AI-assisted DevSecOps system for security analysis in CI/CD. The pipeline integrates SAST, DAST and container security, and uses an LLM to cut false positives and add context to each finding.</p>
+            <p>An AI-assisted DevSecOps system for security analysis in CI/CD. The pipeline integrates SAST, DAST and container security, and uses an LLM to <span class="kw">cut false positives</span> and add context to each finding.</p>
             <h3>Technologies</h3>
             <p>Semgrep, OWASP ZAP, Trivy, GitHub Actions, Claude API, Python</p>
         `
@@ -151,7 +151,7 @@ const sidebarData = {
             <h3>HackTheBox Certified Penetration Testing Specialist</h3>
             <p><strong>Timeline:</strong> Summer 2029<br><strong>Status:</strong> Planned</p>
             <p>Practical exam that covers a full penetration test: enumeration, exploitation, privilege escalation, Active Directory attacks and a professional report.</p>
-            <p>It complements OSCP with HackTheBox's own methodology and puts a lot of weight on Active Directory.</p>
+            <p>It complements OSCP with HackTheBox's own methodology and puts a lot of weight on <span class="kw">Active Directory</span>.</p>
         `
     },
     oscp: {
@@ -160,7 +160,7 @@ const sidebarData = {
             <h3>Offensive Security Certified Professional</h3>
             <p><strong>Timeline:</strong> No date yet<br><strong>Status:</strong> Planned</p>
             <p>The date depends on the workload of PhD Year 3.</p>
-            <p>Offensive Security's flagship certification. The exam lasts 24 hours and requires compromising several machines.</p>
+            <p>Offensive Security's <span class="kw">flagship certification</span>. The exam lasts <span class="kw">24 hours</span> and requires compromising several machines.</p>
             <p>It is often asked for in penetration testing roles.</p>
         `
     },
@@ -204,17 +204,25 @@ const sidebarData = {
             <p>Dissertation writing and defense, wrapping up the doctoral program.</p>
         `
     },
-    tfg: {
-        title: "Bachelor's Thesis: BadUSB Analysis",
+    awardGrado: {
+        title: 'Extraordinary Degree Award',
         content: `
-            <h3>Analysis of HID Emulation Devices: Attack Vectors and Mitigation Strategies</h3>
-            <p><strong>Institution:</strong> Universidad de Alcalá<br><strong>Date:</strong> 2026<br><strong>Advisor:</strong> Manuel Sánchez Rubio</p>
-            <h3>Research Objective</h3>
-            <p>Comprehensive investigation of BadUSB attack mechanisms, analyzing how malicious USB devices exploit HID protocols.</p>
-            <h3>Methodology</h3>
-            <p>• Firmware analysis<br>• Protocol-level USB traffic analysis<br>• OS behavior monitoring<br>• Behavioral detection patterns<br>• Mitigation effectiveness testing</p>
-            <h3>Key Contributions</h3>
-            <p>Proposed novel detection framework based on behavioral analysis identifying suspicious HID device activity patterns.</p>
+            <h3>Escuela Politécnica Superior - Universidad de Alcalá</h3>
+            <p><strong>Granted:</strong> Nov 2026<br><strong>Ceremony:</strong> March 11, 2027, EPS Salón de Actos</p>
+            <p>After the meeting of the Teaching Commission for the 25/26 academic year, I was awarded the <span class="kw">Extraordinary Award</span> for the Bachelor's in Information Systems Engineering, as a result of my <span class="kw">excellent academic record</span>.</p>
+        `
+    },
+    tfg: {
+        title: "Bachelor's Degree in Information Systems Engineering",
+        content: `
+            <h3>Escuela Politécnica Superior - Universidad de Alcalá</h3>
+            <p><strong>Completed:</strong> 2026<br><strong>Status:</strong> Graduated</p>
+            <p>Degree in <span class="kw">Information Systems Engineering</span> at the Universidad de Alcalá, finished with an <span class="kw">Extraordinary Award</span> for the academic record.</p>
+            <h3>Bachelor's Thesis: BadUSB Analysis</h3>
+            <p><strong>Grade:</strong> <span class="kw">10/10</span></p>
+            <p>Analysis of BadUSB attacks, where USB devices pose as keyboards (HID), and how to detect and mitigate them.</p>
+            <p>• Firmware analysis<br>• Protocol-level USB traffic analysis<br>• OS behavior monitoring<br>• Mitigation effectiveness testing</p>
+            <p>Result: a detection approach based on behavioral analysis of USB device activity.</p>
         `
     },
     tfm: {
@@ -229,7 +237,7 @@ const sidebarData = {
             <h3>Architecture</h3>
             <p>GitHub Actions orchestrates Semgrep (SAST), Trivy (container), OWASP ZAP (DAST), and Gitleaks (secrets). LLM-powered module enriches findings.</p>
             <h3>Current Status</h3>
-            <p>Pipeline architecture completed, implementing LLM analysis layer and testing with real-world applications.</p>
+            <p>Pipeline architecture <span class="kw">completed</span>, implementing LLM analysis layer and testing with real-world applications.</p>
         `
     },
     slys: {
