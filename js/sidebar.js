@@ -88,16 +88,8 @@ const sidebarData = {
         title: 'Junior Software Engineer - Indra ATM',
         content: `
             <h3>Indra ATM</h3>
-            <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Nov 2026 (6 months)</p>
+            <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Present</p>
             <p>Promoted to <span class="kw">Junior Software Engineer</span> within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
-        `
-    },
-    indraSwe1: {
-        title: 'Software Engineer I - Indra ATM',
-        content: `
-            <h3>Indra ATM</h3>
-            <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> Nov 2026 - Present</p>
-            <p>Promoted to <span class="kw">Software Engineer I</span> within Indra's Air Traffic Management division.</p>
             <h3>Milestones</h3>
             <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, <span class="kw">cutting deployment time by up to 40%</span>. It replaced manual, outdated emulation processes. Presented to management and <span class="kw">adopted quickly and systematically</span>.</p>
             <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over <span class="kw">UDP</span>, <span class="kw">MODBUS</span> and <span class="kw">SNMP</span>. Used internally and for <span class="kw">external validation</span>; <span class="kw">UK air traffic management companies</span> will also use it.</p>

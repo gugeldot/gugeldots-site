@@ -66,28 +66,13 @@ const careerLanes = [
                 shortTitleEs: 'Ing. Software Jr.',
                 org: 'Indra ATM',
                 orgEs: 'Indra ATM',
-                dateLabel: 'May - Nov 2026',
-                dateLabelEs: 'Mayo - Nov 2026',
+                dateLabel: 'May 2026 - Present',
+                dateLabelEs: 'Mayo 2026 - Actualidad',
                 t: 2026.333,
-                status: 'completed',
-                description: 'Full-time software engineering role at Indra ATM',
-                descriptionEs: 'Puesto a tiempo completo como ingeniero de software en Indra ATM'
-            },
-            {
-                key: 'indraSwe1',
-                title: 'Software Engineer I',
-                titleEs: 'Ingeniero de Software I',
-                shortTitle: 'SWE I',
-                shortTitleEs: 'Ing. Software I',
-                org: 'Indra ATM',
-                orgEs: 'Indra ATM',
-                dateLabel: 'Nov 2026 - Present',
-                dateLabelEs: 'Nov 2026 - Actualidad',
-                t: 2026.833,
                 status: 'in-progress',
                 icon: '»',
-                description: 'Promoted to <span class="kw">Software Engineer I</span>. Built a local deployment tool (<span class="kw">up to 40% faster</span>) and a radar status simulator (<span class="kw">UDP</span>, <span class="kw">MODBUS</span>, <span class="kw">SNMP</span>)',
-                descriptionEs: 'Ascenso a <span class="kw">Ingeniero de Software I</span>. Desarrollo de una herramienta de despliegue local (<span class="kw">hasta un 40% más rápido</span>) y de un simulador de estado de radares (<span class="kw">UDP</span>, <span class="kw">MODBUS</span>, <span class="kw">SNMP</span>)'
+                description: 'Full-time software engineering role at Indra ATM. Built a local deployment tool (<span class="kw">up to 40% faster</span>) and a radar status simulator (<span class="kw">UDP</span>, <span class="kw">MODBUS</span>, <span class="kw">SNMP</span>)',
+                descriptionEs: 'Puesto a tiempo completo como ingeniero de software en Indra ATM. Desarrollo de una herramienta de despliegue local (<span class="kw">hasta un 40% más rápido</span>) y de un simulador de estado de radares (<span class="kw">UDP</span>, <span class="kw">MODBUS</span>, <span class="kw">SNMP</span>)'
             }
         ]
     },

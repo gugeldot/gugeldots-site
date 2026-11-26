@@ -237,16 +237,8 @@ const sidebarTranslations = {
             title: 'Junior Software Engineer - Indra ATM',
             content: `
                 <h3>Indra ATM</h3>
-                <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Nov 2026 (6 months)</p>
+                <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> May 2026 - Present</p>
                 <p>Promoted to <span class="kw">Junior Software Engineer</span> within Indra's Air Traffic Management division, continuing to build professional software development experience while pursuing cybersecurity specialization in parallel.</p>
-            `
-        },
-        indraSwe1: {
-            title: 'Software Engineer I - Indra ATM',
-            content: `
-                <h3>Indra ATM</h3>
-                <p><strong>Type:</strong> Full-time<br><strong>Duration:</strong> Nov 2026 - Present</p>
-                <p>Promoted to <span class="kw">Software Engineer I</span> within Indra's Air Traffic Management division.</p>
                 <h3>Milestones</h3>
                 <p><strong>Local deployment tool.</strong> Built a tool that automates deploying our changes locally, <span class="kw">cutting deployment time by up to 40%</span>. It replaced manual, outdated emulation processes. Presented to management and <span class="kw">adopted quickly and systematically</span>.</p>
                 <p><strong>Radar status simulator.</strong> Built a tool that simulates the status messages of different radars over <span class="kw">UDP</span>, <span class="kw">MODBUS</span> and <span class="kw">SNMP</span>. Used internally and for <span class="kw">external validation</span>; <span class="kw">UK air traffic management companies</span> will also use it.</p>
@@ -495,16 +487,8 @@ const sidebarTranslations = {
             title: 'Ingeniero de Software Junior - Indra ATM',
             content: `
                 <h3>Indra ATM</h3>
-                <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Mayo 2026 - Nov 2026 (6 meses)</p>
+                <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Mayo 2026 - Actualidad</p>
                 <p>Promocionado a <span class="kw">Ingeniero de Software Junior</span> dentro de la división de Gestión de Tráfico Aéreo de Indra, continuando el desarrollo profesional en software mientras compagina la especialización en ciberseguridad.</p>
-            `
-        },
-        indraSwe1: {
-            title: 'Ingeniero de Software I - Indra ATM',
-            content: `
-                <h3>Indra ATM</h3>
-                <p><strong>Tipo:</strong> Tiempo completo<br><strong>Duración:</strong> Nov 2026 - Actualidad</p>
-                <p>Promocionado a <span class="kw">Ingeniero de Software I</span> dentro de la división de Gestión de Tráfico Aéreo de Indra.</p>
                 <h3>Hitos</h3>
                 <p><strong>Herramienta de despliegue local.</strong> Desarrollé una herramienta que automatiza el despliegue en local de nuestros cambios y <span class="kw">reduce hasta un 40% el tiempo de despliegue</span>. Sustituyó a procesos manuales y anticuados para emularlo. Se presentó al grupo directivo y <span class="kw">se adoptó de forma rápida y sistematizada</span>.</p>
                 <p><strong>Simulador de estado de radares.</strong> Desarrollé una herramienta que simula los mensajes de estado de distintos radares sobre <span class="kw">UDP</span>, <span class="kw">MODBUS</span> y <span class="kw">SNMP</span>. Se usa internamente y para <span class="kw">validación externa</span>; también la utilizarán <span class="kw">empresas británicas de gestión de tráfico aéreo</span>.</p>

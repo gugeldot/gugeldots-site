@@ -33,7 +33,7 @@ const searchableContent = [
     { term: 'Reports', section: 3, desc: 'HTB pentest writeups and reports, made with SysReptor', openReports: true },
     { term: 'SysReptor', section: 3, desc: 'Self-hosted reporting platform used to write these reports', openReports: true },
     // Career / education (roadmap)
-    { term: 'Software Engineer I', section: 2, desc: 'Current role at Indra ATM (SWE I)', aliases: ['swe', 'ingeniero de software', 'promotion', 'ascenso'] },
+    { term: 'Junior Software Engineer', section: 2, desc: 'Current role at Indra ATM', aliases: ['swe', 'ingeniero de software', 'junior'] },
     { term: 'Air Traffic Management', section: 2, desc: 'Indra ATM division, radar and ATM software', aliases: ['atm', 'radar', 'tráfico aéreo', 'trafico aereo'] },
     { term: 'Local Deployment Tool', section: 2, desc: 'Cuts deployment time by up to 40%', aliases: ['despliegue', 'deployment', 'emulation'] },
     { term: 'Radar Status Simulator', section: 2, desc: 'Simulates radar status over UDP, MODBUS and SNMP', aliases: ['udp', 'snmp', 'simulador', 'radares'] },
