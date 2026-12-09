@@ -214,16 +214,17 @@ function renderGuideDetail(key, t) {
     const rep = guideReport(key);
     const lang = reportsLanguage;
     const gl = t.guide;
+    const L = v => (v && typeof v === 'object' && !Array.isArray(v)) ? (v[lang] ?? v.en ?? '') : v;
 
     const glance = g.glance.map(x =>
         `<div class="gd-stat"><span class="gd-stat__k">${escapeHtml(x.k[lang])}</span><span class="gd-stat__v">${escapeHtml(x.v)}</span></div>`
     ).join('');
 
     const path = g.path.map((s, i) =>
-        `<li><span class="gd-step__n">${i + 1}</span><span>${escapeHtml(s)}</span></li>`
+        `<li><span class="gd-step__n">${i + 1}</span><span>${escapeHtml(L(s))}</span></li>`
     ).join('');
 
-    const concepts = g.concepts.map(c => `<span class="gd-concept">${escapeHtml(c)}</span>`).join('');
+    const concepts = g.concepts.map(c => `<span class="gd-concept">${escapeHtml(L(c))}</span>`).join('');
 
     const resources = g.resources.map(grp => `
         <div class="gd-resgroup">
@@ -234,8 +235,8 @@ function renderGuideDetail(key, t) {
                     return `<a class="gd-res" href="${escapeHtml(it.u)}" target="_blank" rel="noopener noreferrer">
                         <span class="gd-res__badge gd-res__badge--${escapeHtml(it.b)}">${escapeHtml(badge[lang])}</span>
                         <span class="gd-res__body">
-                            <span class="gd-res__t">${escapeHtml(it.t)} &nearr;</span>
-                            <span class="gd-res__d">${escapeHtml(it.d)}</span>
+                            <span class="gd-res__t">${escapeHtml(L(it.t))} &nearr;</span>
+                            <span class="gd-res__d">${escapeHtml(L(it.d))}</span>
                         </span>
                     </a>`;
                 }).join('')}
@@ -253,7 +254,7 @@ function renderGuideDetail(key, t) {
     </div>
     <div class="gd-scroll">
         <p class="gd-audience">${escapeHtml(GUIDES_AUDIENCE[lang])}</p>
-        <p class="gd-summary">${escapeHtml(g.summary)}</p>
+        <p class="gd-summary">${escapeHtml(L(g.summary))}</p>
 
         <div class="gd-stats">${glance}</div>
 
