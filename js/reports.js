@@ -31,14 +31,20 @@ const REPORTS = [
     { group: 'labs', name: 'Dante',          icon: 'dante', big: true, meta: 'HTB Pro Lab · Multi-host',   tags: ['Active Directory', 'Pivoting'],            pdf: null },
     { group: 'labs', name: 'Wanderer',       icon: 'wanderer', ext: 'svg', big: true, meta: 'HTB Pro Lab · Recon',        tags: ['Recon', 'Lateral movement'],               pdf: null },
 
-    { group: 'guides', name: 'eJPTv2 Study Guide',  icon: 'ejptv2', ext: 'svg', meta: 'INE · Study guide', tags: ['eJPT', 'Methodology', 'Checklist'], pdf: null },
-    { group: 'guides', name: 'eCPPTv3 Study Guide', icon: 'ecpptv3', ext: 'svg', meta: 'INE · Study guide', tags: ['eCPPT', 'Methodology', 'Roadmap'],  pdf: null }
+    { group: 'guides', name: 'eJPTv2 Study Guide',  icon: 'ejptv2', ext: 'svg', meta: 'INE · Study guide', tags: ['eJPT', 'Core concepts', 'Methodology'], pdf: 'reports/ejptv2.pdf', sha256: '9f84cd1c82872453618cbc8de117876332376957aac1268817cbc9a61b21d58b' },
+    { group: 'guides', name: 'eCPPTv3 Study Guide', icon: 'ecpptv3', ext: 'svg', meta: 'INE · Study guide', tags: ['eCPPT', 'AD & Pivoting', 'Methodology'], pdf: 'reports/ecpptv3.pdf', sha256: '574f0aacf5671ee55b9f941337bffb06d64d24d625b0a17ef5964c3c3cdb5146' }
 ];
 
 const I18N = {
     en: {
         soon: 'Coming soon', ready: 'Available', view: 'View report',
+        viewGuide: 'Open guide',
         checksumCopied: 'Copied!', checksumTitle: 'Click to copy the full SHA-256 hash',
+        guide: {
+            glance: 'At a glance', path: 'Learning path', concepts: 'Core concepts',
+            resources: 'Resources that actually help', readFull: 'Read the full guide (PDF)',
+            official: 'Official certification page', close: 'Close'
+        },
         groups: {
             machines: ['Machines', ''],
             labs: ['Labs & Large Machines', 'Multi-host environments: Active Directory, pivoting and recon'],
@@ -47,7 +53,13 @@ const I18N = {
     },
     es: {
         soon: 'Próximamente', ready: 'Disponible', view: 'Ver informe',
+        viewGuide: 'Abrir guía',
         checksumCopied: '¡Copiado!', checksumTitle: 'Clic para copiar el hash SHA-256 completo',
+        guide: {
+            glance: 'De un vistazo', path: 'Ruta de aprendizaje', concepts: 'Conceptos clave',
+            resources: 'Recursos que de verdad ayudan', readFull: 'Leer la guía completa (PDF)',
+            official: 'Página oficial de la certificación', close: 'Cerrar'
+        },
         groups: {
             machines: ['Máquinas', ''],
             labs: ['Labs y máquinas grandes', 'Entornos multi-host: Active Directory, pivoting y reconocimiento'],
@@ -83,8 +95,9 @@ function escapeHtml(text) {
 
 function renderCard(r, t) {
     const ready = Boolean(r.pdf);
+    const guideKey = (r.group === 'guides' && typeof GUIDES_DETAIL !== 'undefined' && GUIDES_DETAIL[r.icon]) ? r.icon : null;
     const attrs = ready
-        ? `class="report-card" tabindex="0" role="button" data-pdf="${escapeHtml(r.pdf)}" data-name="${escapeHtml(r.name)}" data-sha256="${escapeHtml(r.sha256 || '')}"`
+        ? `class="report-card" tabindex="0" role="button" data-pdf="${escapeHtml(r.pdf)}" data-name="${escapeHtml(r.name)}" data-sha256="${escapeHtml(r.sha256 || '')}"${guideKey ? ` data-guide="${escapeHtml(guideKey)}"` : ''}`
         : 'class="report-card report-card--soon"';
     const icon = `<img src="resources/icons/${r.icon}.${r.ext || 'png'}" alt="" onerror="this.parentNode.classList.add('report-icon--missing');this.remove()">`;
 
@@ -97,7 +110,7 @@ function renderCard(r, t) {
             <div class="report-tags">
                 ${r.tags.map(tag => `<span class="report-tag">${escapeHtml(tag)}</span>`).join('')}
             </div>
-            ${ready ? `<span class="report-cta">${t.view} &rarr;</span>` : ''}
+            ${ready ? `<span class="report-cta">${guideKey ? t.viewGuide : t.view} &rarr;</span>` : ''}
         </div>
         <div class="report-icon${r.big ? ' report-icon--big' : ''}" data-initial="${escapeHtml(r.name.charAt(0))}">${icon}</div>
     </article>`;
@@ -126,6 +139,12 @@ function applyReportsLanguage() {
         el.innerHTML = el.dataset[reportsLanguage];
     });
     renderReports();
+    // Re-render an open guide detail so its chrome follows the language switch
+    const gm = document.getElementById('guideModal');
+    if (gm && gm.classList.contains('active')) {
+        const key = gm.dataset.openKey;
+        if (key && GUIDES_DETAIL[key]) document.getElementById('guideContent').innerHTML = renderGuideDetail(key, I18N[reportsLanguage]);
+    }
 }
 
 let pdfCloseTimer = null;
@@ -149,7 +168,8 @@ function openPdfModal(name, pdf, sha256) {
 
 function closePdfModal() {
     document.getElementById('pdfModal').classList.remove('active');
-    document.body.style.overflow = '';
+    // Keep the page locked if the guide detail is still open behind the viewer
+    if (!document.getElementById('guideModal').classList.contains('active')) document.body.style.overflow = '';
     // Blank the iframe only after the exit animation, or it would flash empty
     clearTimeout(pdfCloseTimer);
     clearTimeout(pdfFallbackTimer);
@@ -175,6 +195,107 @@ function copyChecksum() {
     }, 1200);
 }
 
+// ---------- Study-guide detail ----------
+const GUIDE_BADGE = {
+    official: { en: 'Official', es: 'Oficial' },
+    course:   { en: 'Course',   es: 'Curso' },
+    video:    { en: 'Video',    es: 'Vídeo' },
+    docs:     { en: 'Docs',     es: 'Docs' },
+    lab:      { en: 'Lab',      es: 'Lab' },
+    free:     { en: 'Free',     es: 'Gratis' }
+};
+
+function guideReport(key) {
+    return REPORTS.find(r => r.group === 'guides' && r.icon === key) || {};
+}
+
+function renderGuideDetail(key, t) {
+    const g = GUIDES_DETAIL[key];
+    const rep = guideReport(key);
+    const lang = reportsLanguage;
+    const gl = t.guide;
+
+    const glance = g.glance.map(x =>
+        `<div class="gd-stat"><span class="gd-stat__k">${escapeHtml(x.k[lang])}</span><span class="gd-stat__v">${escapeHtml(x.v)}</span></div>`
+    ).join('');
+
+    const path = g.path.map((s, i) =>
+        `<li><span class="gd-step__n">${i + 1}</span><span>${escapeHtml(s)}</span></li>`
+    ).join('');
+
+    const concepts = g.concepts.map(c => `<span class="gd-concept">${escapeHtml(c)}</span>`).join('');
+
+    const resources = g.resources.map(grp => `
+        <div class="gd-resgroup">
+            <h4>${escapeHtml(grp.group[lang])}</h4>
+            <div class="gd-reslist">
+                ${grp.items.map(it => {
+                    const badge = GUIDE_BADGE[it.b] || { en: it.b, es: it.b };
+                    return `<a class="gd-res" href="${escapeHtml(it.u)}" target="_blank" rel="noopener noreferrer">
+                        <span class="gd-res__badge gd-res__badge--${escapeHtml(it.b)}">${escapeHtml(badge[lang])}</span>
+                        <span class="gd-res__body">
+                            <span class="gd-res__t">${escapeHtml(it.t)} &nearr;</span>
+                            <span class="gd-res__d">${escapeHtml(it.d)}</span>
+                        </span>
+                    </a>`;
+                }).join('')}
+            </div>
+        </div>`).join('');
+
+    return `
+    <div class="gd-head">
+        <img class="gd-badge" src="${escapeHtml(g.badge)}" alt="">
+        <div class="gd-head__text">
+            <h2>${escapeHtml(rep.name || key)}</h2>
+            <p class="gd-fullname">${escapeHtml(g.fullName)}</p>
+        </div>
+        <button type="button" class="pdf-btn pdf-btn--close gd-close" onclick="closeGuideModal()">${escapeHtml(gl.close)}</button>
+    </div>
+    <div class="gd-scroll">
+        <p class="gd-audience">${escapeHtml(GUIDES_AUDIENCE[lang])}</p>
+        <p class="gd-summary">${escapeHtml(g.summary)}</p>
+
+        <div class="gd-stats">${glance}</div>
+
+        <figure class="gd-figure">${g.diagram}<figcaption>${escapeHtml(g.diagramCaption[lang])}</figcaption></figure>
+
+        <h3 class="gd-h">${escapeHtml(gl.path)}</h3>
+        <ol class="gd-steps">${path}</ol>
+
+        <h3 class="gd-h">${escapeHtml(gl.concepts)}</h3>
+        <div class="gd-concepts">${concepts}</div>
+
+        <h3 class="gd-h">${escapeHtml(gl.resources)}</h3>
+        ${resources}
+
+        <div class="gd-actions">
+            <button type="button" class="gd-cta" onclick="openGuidePdf('${escapeHtml(key)}')">${escapeHtml(gl.readFull)} &rarr;</button>
+            <a class="gd-link" href="${escapeHtml(g.official)}" target="_blank" rel="noopener noreferrer">${escapeHtml(gl.official)} &nearr;</a>
+        </div>
+    </div>`;
+}
+
+function openGuideModal(key) {
+    if (!GUIDES_DETAIL || !GUIDES_DETAIL[key]) return;
+    const t = I18N[reportsLanguage];
+    document.getElementById('guideContent').innerHTML = renderGuideDetail(key, t);
+    const gm = document.getElementById('guideModal');
+    gm.dataset.openKey = key;
+    gm.classList.add('active');
+    gm.scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+}
+
+function closeGuideModal() {
+    document.getElementById('guideModal').classList.remove('active');
+    if (!document.getElementById('pdfModal').classList.contains('active')) document.body.style.overflow = '';
+}
+
+function openGuidePdf(key) {
+    const rep = guideReport(key);
+    if (rep.pdf) openPdfModal(rep.name, rep.pdf, rep.sha256);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     // Language is chosen on the main page: it arrives via ?lang= (standalone) or postMessage (panel)
     const requested = new URLSearchParams(location.search).get('lang');
@@ -183,7 +304,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const grid = document.getElementById('reportsGrid');
     const openFromCard = card => {
-        if (card && card.dataset.pdf) openPdfModal(card.dataset.name, card.dataset.pdf, card.dataset.sha256);
+        if (!card) return;
+        if (card.dataset.guide) openGuideModal(card.dataset.guide);
+        else if (card.dataset.pdf) openPdfModal(card.dataset.name, card.dataset.pdf, card.dataset.sha256);
     };
     grid.addEventListener('click', e => openFromCard(e.target.closest('.report-card')));
     grid.addEventListener('keydown', e => {
@@ -195,6 +318,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.getElementById('pdfModal').addEventListener('click', e => {
         if (e.target.id === 'pdfModal') closePdfModal();
+    });
+
+    document.getElementById('guideModal').addEventListener('click', e => {
+        if (e.target.id === 'guideModal') closeGuideModal();
     });
 
     document.getElementById('pdfChecksum').addEventListener('click', copyChecksum);
@@ -209,6 +336,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('keydown', e => {
         if (e.key !== 'Escape') return;
         if (document.getElementById('pdfModal').classList.contains('active')) closePdfModal();
+        else if (document.getElementById('guideModal').classList.contains('active')) closeGuideModal();
         else if (embedded) closeParentPanel();
     });
 
