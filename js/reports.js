@@ -25,9 +25,9 @@ const REPORTS = [
     { group: 'machines', name: 'Artificial',  icon: 'artificial',  meta: 'Hack The Box · Linux · Easy',   tags: ['Keras RCE', 'SQLite creds', 'Backrest'],  pdf: 'reports/artificial.pdf', sha256: '3f1436b8f90bed01923f40c75a718c86338e92934f96268dcdeb3a57abdd5f02' },
 
     { group: 'labs', name: 'Wreath',         icon: 'wreath',         meta: 'TryHackMe · 3 hosts',        tags: ['Pivoting', 'Multi-host'],                  pdf: null },
-    { group: 'labs', name: 'BigPivoting',    icon: 'bigpivoting',    meta: 'Dockerlabs · 5 hosts',       tags: ['Pivoting', 'Chisel', 'Proxychains'],       pdf: null },
-    { group: 'labs', name: 'LittlePivoting', icon: 'littlepivoting', meta: 'Dockerlabs · 3 hosts',       tags: ['Pivoting', 'Multi-host'],                  pdf: null },
-    { group: 'labs', name: 'Blackfield',     icon: 'blackfield',     meta: 'Hack The Box · Windows',     tags: ['Active Directory', 'AS-REP roasting', 'DCSync'], pdf: null },
+    { group: 'labs', name: 'BigPivoting',    icon: 'bigpivoting',    meta: 'Dockerlabs · 5 hosts',       tags: ['Pivoting', 'Chisel & Socat', 'Path Traversal'], pdf: 'reports/bigpivoting.pdf', sha256: '914d521e346ae88a931181f4ac4a94718fdedf6672ec6daa10f300dcf10bbb44' },
+    { group: 'labs', name: 'LittlePivoting', icon: 'littlepivoting', meta: 'Dockerlabs · 3 hosts',       tags: ['Pivoting', 'Chisel & Socat', 'LFI'],       pdf: 'reports/littlepivoting.pdf', sha256: '45706ed4cad555a20690aabe6b0af62327ebe99778360d33bb767a82904e83d9' },
+    { group: 'labs', name: 'Blackfield',     icon: 'blackfield',     meta: 'Hack The Box · Windows',     tags: ['Active Directory', 'AS-REP Roasting', 'Pass-the-Hash'], pdf: 'reports/blackfield.pdf', sha256: 'b2e7edbd1292d7be23df9762d6f3bc141e675df39eb48a9f1c42cbcdc7e0f12b' },
     { group: 'labs', name: 'Dante',          icon: 'dante', big: true, meta: 'HTB Pro Lab · Multi-host',   tags: ['Active Directory', 'Pivoting'],            pdf: null },
     { group: 'labs', name: 'Wanderer',       icon: 'wanderer', ext: 'svg', big: true, meta: 'HTB Pro Lab · Recon',        tags: ['Recon', 'Lateral movement'],               pdf: null },
 
